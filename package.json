@@ -1,0 +1,27 @@
+{
+  "name": "318.2",
+  "version": "1.0.0",
+  "description": "- Create an Express application.\r - Implement Express routing.\r - Explain the usage of route paths.\r - Create routes with route parameters.\r - Create Express middleware.\r - Use Express middleware, including third-party middleware.\r - Summarize common middleware use cases.\r - Explain the purpose of template engines.\r - Create and register a basic template engine.\r - Use response object methods to generate rendered template views.\r - Use response object methods to send JSON data responses to client requests",
+  "homepage": "https://github.com/JGomez1612/318.2-lecture-exercise#readme",
+  "bugs": {
+    "url": "https://github.com/JGomez1612/318.2-lecture-exercise/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JGomez1612/318.2-lecture-exercise.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
